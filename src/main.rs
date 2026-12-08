@@ -1,5 +1,5 @@
 //! Memrium Archive: look into an archive, take files out of it, or pack files into one. On Chebrium; the work is done by
-//! `memrium_de::archive` on a thread of its own, so the window stays alive and the job can be stopped.
+//! `memrium_core::archive` on a thread of its own, so the window stays alive and the job can be stopped.
 //!
 //!   memrium_archive <archive>              browse it
 //!   memrium_archive --extract <archive>    take everything out beside it (into a folder named like the archive)
@@ -10,8 +10,8 @@ use chebrium::draw::Align;
 use chebrium::input::{Key, KeyMods};
 use chebrium::ui::{inside, Ui};
 use chebrium::widgets::{self, fit};
-use memrium_de::archive::{self, Entry, Format, Progress, Summary, CREATE};
-use memrium_de::fsops::{self, human_size};
+use memrium_core::archive::{self, Entry, Format, Progress, Summary, CREATE};
+use memrium_core::fsops::{self, human_size};
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 use std::sync::{
