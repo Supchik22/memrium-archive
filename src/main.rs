@@ -405,7 +405,7 @@ impl ArchiveApp {
         for (f, tinted) in facts {
             x += chip(ui, x, 46.0, f, tinted.then_some(accent));
         }
-        ui.fill([0.0, HEAD_H - 1.0, w, 1.0], 0.0, ink, 0.09);
+        chebrium::widgets::hline(ui, [0.0, HEAD_H - 1.0, w, 1.0]);
     }
 
     fn browse(&mut self, ui: &mut Ui<'_>, size: [f32; 2]) {
@@ -480,7 +480,7 @@ impl ArchiveApp {
         }
         // the column heads, on the card's top strip (over whatever scrolled under it)
         ui.fill([card_r[0] + 1.0, card_r[1] + 1.0, card_r[2] - 2.0, COLS_H - 1.0], 13.0, card_color(ui.dark), 1.0);
-        ui.fill([card_r[0] + 14.0, card_r[1] + COLS_H - 1.0, card_r[2] - 28.0, 1.0], 0.0, ink, 0.09);
+        chebrium::widgets::hline(ui, [card_r[0] + 14.0, card_r[1] + COLS_H - 1.0, card_r[2] - 28.0, 1.0]);
         let right = card_r[0] + card_r[2] - 6.0 - 16.0;
         ui.text(card_r[0] + 48.0, card_r[1] + 20.0, "Name", 11.5, true, ink, 0.5, Align::Left);
         ui.text(right - 110.0 - 150.0 + 22.0, card_r[1] + 20.0, "Modified", 11.5, true, ink, 0.5, Align::Left);
@@ -525,7 +525,7 @@ impl ArchiveApp {
         let (ink, accent) = (ui.ink, ui.accent);
         let bar = [0.0, h - BAR_H, w, BAR_H];
         ui.fill(bar, 0.0, card_color(ui.dark), 1.0);
-        ui.fill([0.0, bar[1], w, 1.0], 0.0, ink, 0.09);
+        chebrium::widgets::hline(ui, [0.0, bar[1], w, 1.0]);
         if let Some(job) = &self.job {
             // a job: how far it is, what it is on, and a button to stop it
             let frac = if job.total > 0 { (job.progress.bytes as f32 / job.total as f32).clamp(0.0, 1.0) } else { 0.0 };
