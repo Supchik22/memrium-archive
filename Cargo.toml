@@ -3,7 +3,7 @@ name = "memrium-archive"
 version = "0.1.0"
 edition = "2021"
 description = "Browse, extract and create zip, tar, 7z and other archives."
-license = "MIT"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/Supchik22/memrium-archive"
 
 [[bin]]
