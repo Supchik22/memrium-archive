@@ -309,20 +309,12 @@ fn card_color(dark: bool) -> [f32; 3] {
     if dark { [0.165, 0.165, 0.165] } else { [1.0, 1.0, 1.0] }
 }
 
-/// A card: the colour of a surface and a hairline round it.
 fn card(ui: &mut Ui<'_>, r: [f32; 4], radius: f32) {
-    let ink = ui.ink;
-    ui.fill(r, radius, ink, 0.09);
-    ui.fill([r[0] + 1.0, r[1] + 1.0, r[2] - 2.0, r[3] - 2.0], radius - 1.0, card_color(ui.dark), 1.0);
+    ui.card(r, radius);
 }
 
-/// A small pill with a word in it; returns its width.
 fn chip(ui: &mut Ui<'_>, x: f32, y: f32, text: &str, tint: Option<[f32; 3]>) -> f32 {
-    let w = ui.measure_raw(text, 11.5, true) + 16.0;
-    let (ink, col) = (ui.ink, tint.unwrap_or(ui.ink));
-    ui.fill([x, y, w, 20.0], 10.0, col, if tint.is_some() { 0.18 } else { 0.08 });
-    ui.text_raw(x + 8.0, y + 14.5, text, 11.5, true, if tint.is_some() { col } else { ink }, if tint.is_some() { 1.0 } else { 0.62 }, Align::Left);
-    w + 6.0
+    chebrium::design::chip(ui, x, y, text, tint)
 }
 
 /// A section's small heading.
