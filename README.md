@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="icon-dark.png">
+    <img src="icon.png" width="128" height="128" alt="memrium-archive">
+  </picture>
+</p>
+
 # memrium-archive
 
 Browse, extract and create zip, tar, 7z and other archives.
