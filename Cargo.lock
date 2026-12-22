@@ -2718,7 +2718,7 @@ dependencies = [
 [[package]]
 name = "vello_api"
 version = "0.0.7"
-source = "git+https://github.com/Supchik22/memrium#e34e4ef3ff15f9a5a745bd2d305df6bdbac8adad"
+source = "git+https://github.com/Supchik22/memrium#133e20cf9350a8da65e0e3460717ae9523d510bc"
 dependencies = [
  "bytemuck",
  "peniko",
@@ -2727,7 +2727,7 @@ dependencies = [
 [[package]]
 name = "vello_common"
 version = "0.0.7"
-source = "git+https://github.com/Supchik22/memrium#e34e4ef3ff15f9a5a745bd2d305df6bdbac8adad"
+source = "git+https://github.com/Supchik22/memrium#133e20cf9350a8da65e0e3460717ae9523d510bc"
 dependencies = [
  "bytemuck",
  "fearless_simd",
@@ -2744,7 +2744,7 @@ dependencies = [
 [[package]]
 name = "vello_cpu"
 version = "0.0.7"
-source = "git+https://github.com/Supchik22/memrium#e34e4ef3ff15f9a5a745bd2d305df6bdbac8adad"
+source = "git+https://github.com/Supchik22/memrium#133e20cf9350a8da65e0e3460717ae9523d510bc"
 dependencies = [
  "bytemuck",
  "hashbrown 0.16.1",
